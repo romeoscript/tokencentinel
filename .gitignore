@@ -1,0 +1,11 @@
+.vercel
+.env
+node_modules
+package-lock.json
+.DS_Store
+.cursorrules
+.cursorignore
+.cursor
+.cursorignore
+.cursorrules
+.cursorignore
